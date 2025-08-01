@@ -1,0 +1,95 @@
+*{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        
+
+    }
+    
+    
+    #container{
+        background: linear-gradient(90deg, rgba(10, 2, 60, 0.973),rgb(18, 66, 223), rgb(8, 33, 160));
+        height: 100vh;
+        padding-top: 50px;
+        
+    }
+
+    .taskcontainer{
+        background-color: #ecf0f3;
+        width: 45%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 13px;
+        padding-bottom: 10px;
+        padding-top: 40px;
+        padding-left: 20px;
+        box-shadow: inset 15px 15px 15px #ffffff,
+                      15px 15px 15px rgba(0,0,0,.18);
+        
+    }
+
+    .inputbox{
+        display: flex;
+        margin: 12px
+    }
+
+    #inputitem{
+        margin-right: 20px;
+        width: 80%;
+        height: 34px;
+        border-radius: 5px;
+        border: none;
+        padding-left: 5px;
+        box-shadow: inset 15px 15px 15px #ffffff,
+                      15px 15px 15px rgba(0,0,0,.18);
+        font-size: 15px;
+    }
+
+    #btn{
+        width: 20%;
+        padding: 5px;
+        background-color: rgb(47, 47, 225);
+        cursor: pointer;
+        color: white;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .tasks{
+        display: block;
+        margin-left: 12px
+        
+    }
+
+    .task{
+        border-radius: 5px;
+        background-color: white;
+        width: 95%;
+        height: 35px;
+        padding: 5px;
+        display: flex;
+        margin-bottom: 10px;
+        
+    }
+
+    h3{
+        display: inline-block;
+        width: 80%;
+    }
+    .donebtn{
+        
+        
+        margin-right: 5px;
+        border: none;
+        border-radius: 5px;
+        padding: 5px;
+        cursor: pointer;
+        
+    }
+    .deletebtn{
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+
+    }
